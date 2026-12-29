@@ -28,6 +28,8 @@ Aplicación móvil Android para la exploración, comparación y aprendizaje sobr
 
 ## Arranque rápido
 
+- Nota: por seguridad, el archivo app/google-services.json no se incluye en el repositorio. Para compilar el proyecto en Android Studio, añade tu propio google-services.json de Firebase dentro de la carpeta app/.
+
 ### 1. Requisitos previos
 
 - **Android Studio** instalado.
